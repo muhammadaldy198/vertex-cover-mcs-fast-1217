@@ -10,3 +10,4 @@ bound, bitmask adjacency throughout. Practice 41ms, faster
 than the previous 46ms entry, same exact answers. Hidden
 kinds covered: bipartite, forest, dense, planted, regular,
 sparse, symmetric, traps, duplicates and self loops.
+Three greedy seeds warm the bound; exactness unchanged.
